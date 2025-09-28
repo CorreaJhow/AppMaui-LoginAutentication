@@ -1,6 +1,6 @@
 # AppMaui-LoginAutentication
 
-## 🇧🇷 
+## Portugues 
 
 ### Sobre
 Este é um **projeto didático**, criado a partir de um curso online, que estou fazendo como parte dos meus estudos, pois tenho muito interesse em desenvolver apps mobile no futuro.  
@@ -37,7 +37,7 @@ Aqui estão os arquivos/pastas principais:
 
 ---
 
-## 🇬🇧 English (Simple)
+## English
 
 ### About
 This is a **teaching project**, built from an online course, that I’m doing as part of my studies because I'm very interested in building mobile apps in the future.  
